@@ -1,0 +1,11 @@
+# Arquivos de log (grandes demais para o GitHub)
+*.gz
+*.log
+
+# Cache gerado pelo app
+logs_cache.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
